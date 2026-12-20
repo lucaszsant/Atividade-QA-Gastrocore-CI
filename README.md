@@ -1,4 +1,6 @@
+![QA E2E](https://github.com/lucaszsant/Atividade-QA-Gastrocore-CI/actions/workflows/qa-e2e.yml/badge.svg)
 
+# QA GastroCore CI
 # QA GastroCore CI
 
 Projeto de automação de testes E2E utilizando Playwright e GitHub Actions.
